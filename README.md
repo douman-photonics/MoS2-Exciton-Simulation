@@ -59,4 +59,168 @@ E\psi(r),
 where the reduced mass is
 
 \[
-\mu=\frac
+\mu=\frac{m_e m_h}{m_e+m_h}.
+\]
+
+The ground-state energy is obtained from the lowest eigenvalue of the discretized Hamiltonian.
+
+The exciton binding energy is defined as
+
+\[
+E_b=-E_0,
+\]
+
+where the zero of energy corresponds to an unbound electron–hole pair.
+
+### 3. Radial Probability Density
+
+The radial probability density is calculated as
+
+\[
+P(r)=2\pi r|\psi(r)|^2,
+\]
+
+with the normalization condition
+
+\[
+\int_0^\infty P(r)\,dr=1.
+\]
+
+The position of the maximum of \(P(r)\) represents the most probable electron–hole separation.
+
+## Simulation Parameters
+
+| Parameter | Value |
+|---|---:|
+| Material | MoS₂ |
+| Electron effective mass | \(0.47m_0\) |
+| Hole effective mass | \(0.54m_0\) |
+| Reduced mass | \(0.2513m_0\) |
+| Dielectric constant, \(\kappa\) | 2.45 |
+| Screening length, \(r_0\) | 3.30 nm |
+| Maximum radial distance | 100 nm |
+| Number of grid points | 5000 |
+
+## Numerical Results
+
+For the parameter set above, the simulation gives the following ground-state results:
+
+| Quantity | Numerical result |
+|---|---:|
+| Ground-state energy | -0.20495180 eV |
+| Exciton binding energy | 204.95180 meV |
+| Wavefunction normalization | 1.00000000 |
+| Radial probability integral | 1.00000000 |
+| Most probable separation | 0.8500 nm |
+
+These values correspond to the numerical settings listed above.
+
+## Results and Visualizations
+
+### 1. Interaction Potential
+
+![Rytova-Keldysh Interaction Potential](Results/01_Interaction_Potential.png)
+
+### 2. Ground-State Wavefunction
+
+![Ground-State Wavefunction](Results/02_Ground_State_Wavefunction.png)
+
+### 3. Radial Probability Density
+
+![Radial Probability Density](Results/03_Radial_Probability_Density.png)
+
+### 4. Binding Energy vs. Dielectric Constant
+
+![Binding Energy vs Dielectric Constant](Results/04_Binding_Energy_vs_Kappa.png)
+
+### 5. Numerical Convergence
+
+![Numerical Convergence](Results/05_Numerical_Convergence.png)
+
+### 6. Relative Convergence Error
+
+![Relative Convergence Error](Results/06_Relative_Convergence_Error.png)
+
+### 7. Domain-Size Convergence
+
+![Domain-Size Convergence](Results/07_Domain_Size_Convergence.png)
+
+## Numerical Convergence
+
+Two numerical convergence tests are included.
+
+**Grid-resolution convergence:** The number of radial grid points is varied while keeping the maximum radial distance fixed at 100 nm.
+
+**Domain-size convergence:** The maximum radial distance is varied while maintaining an approximately constant radial grid spacing of 0.02 nm.
+
+The calculations provide a numerical assessment of the stability of the computed binding energy with respect to these discretization parameters.
+
+## Project Structure
+
+```text
+MoS2-Exciton-Simulation/
+│
+├── MoS2_Exciton_Simulation.m
+├── README.md
+├── LICENSE
+│
+└── Results/
+    ├── schematic.png
+    ├── 01_Interaction_Potential.png
+    ├── 02_Ground_State_Wavefunction.png
+    ├── 03_Radial_Probability_Density.png
+    ├── 04_Binding_Energy_vs_Kappa.png
+    ├── 05_Numerical_Convergence.png
+    ├── 06_Relative_Convergence_Error.png
+    ├── 07_Domain_Size_Convergence.png
+    └── Exciton_Results.mat
+```
+
+## Requirements
+
+- MATLAB
+- MATLAB functions and capabilities: `eigs`, `spdiags`, `sparse`, `table` is not required, and `exportgraphics`.
+
+No external toolbox is required for the numerical integration and eigenvalue calculation used in the main simulation.
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open MATLAB.
+3. Set the project directory as the current working directory.
+4. Run:
+
+```matlab
+MoS2_Exciton_Simulation
+```
+
+The script performs the simulation, generates the figures, and saves the numerical results in the `Results` directory.
+
+## Saved Numerical Data
+
+The file `Exciton_Results.mat` contains the main simulation outputs, including:
+
+- Physical parameters and effective masses.
+- Radial coordinate and interaction potential.
+- Ground-state wavefunction.
+- Radial probability density.
+- Ground-state energy and binding energy.
+- Dielectric-constant dependence.
+- Grid-resolution convergence data.
+- Domain-size convergence data.
+
+The saved data can be loaded in MATLAB using:
+
+```matlab
+load('Results/Exciton_Results.mat');
+```
+## Author
+
+**Douman**
+
+M.Sc. in Photonics
+
+Research Interests: Photonic Crystals, Computational Photonics, Numerical Electromagnetics, and Optical Physics.
+## License
+
+This project is distributed under the MIT License.
