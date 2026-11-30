@@ -42,16 +42,8 @@ For the exciton ground state with zero angular momentum, the radial equation is
 The radial Schrödinger equation for the exciton ground state is
 
 $$
--\frac{\hbar^2}{2\mu}
-\left[
-\frac{d^2\psi}{dr^2}
-+
-\frac{1}{r}\frac{d\psi}{dr}
-\right]
-+
-V_{\mathrm{RK}}(r)\psi(r)
-=
-E\psi(r).
+-\frac{\hbar^2}{2\mu} \left[ \frac{d^2\psi}{dr^2} + \frac{1}{r}\frac{d\psi}{dr}
+\right] + V_{\mathrm{RK}}(r)\psi(r) = E\psi(r).
 $$
 
 where the reduced mass is
