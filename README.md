@@ -20,15 +20,11 @@ The project also investigates the dependence of the exciton binding energy on th
 
 The electron–hole interaction is modeled using
 
-\[
-V_{\mathrm{RK}}(r)=
--\frac{\pi e^2}{2\kappa r_0}
-\left[
-H_0\left(\frac{r}{r_0}\right)
--
-Y_0\left(\frac{r}{r_0}\right)
-\right],
-\]
+$$
+V_{\mathrm{RK}}(r)= -\frac{\pi e^2}{2\kappa r_0}
+\left[ H_0\left(\frac{r}{r_0}\right) - Y_0\left(\frac{r}{r_0}\right)
+\right]
+$$
 
 where:
 
