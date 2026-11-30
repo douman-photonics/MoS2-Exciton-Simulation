@@ -39,7 +39,9 @@ The potential is evaluated numerically using an integral representation.
 
 For the exciton ground state with zero angular momentum, the radial equation is
 
-\[
+The radial Schrödinger equation for the exciton ground state is
+
+$$
 -\frac{\hbar^2}{2\mu}
 \left[
 \frac{d^2\psi}{dr^2}
@@ -49,24 +51,24 @@ For the exciton ground state with zero angular momentum, the radial equation is
 +
 V_{\mathrm{RK}}(r)\psi(r)
 =
-E\psi(r),
-\]
+E\psi(r).
+$$
 
 where the reduced mass is
 
-\[
+$$
 \mu=\frac{m_e m_h}{m_e+m_h}.
-\]
+$$
 
 The ground-state energy is obtained from the lowest eigenvalue of the discretized Hamiltonian.
 
 The exciton binding energy is defined as
 
-\[
+$$
 E_b=-E_0,
-\]
+$$
 
-where the zero of energy corresponds to an unbound electron–hole pair.
+where $E_0$ is the ground-state energy and the zero of energy corresponds to an unbound electron-hole pair.
 
 ### 3. Radial Probability Density
 
