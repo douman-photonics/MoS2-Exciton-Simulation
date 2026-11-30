@@ -206,11 +206,12 @@ load('Results/Exciton_Results.mat');
 ```
 ## Author
 
-**Douman**
+**Douman**  
+PhD Student in Photonics  
+University of Tabriz
 
-M.Sc. in Photonics
+Research Interests: Photonic Crystals, Nonlinear Optics, Excitonic Physics, and Scientific Computing.
 
-Research Interests: Photonic Crystals, Computational Photonics, Numerical Electromagnetics, and Optical Physics.
 ## License
 
 This project is distributed under the MIT License.
