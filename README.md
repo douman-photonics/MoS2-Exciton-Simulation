@@ -28,10 +28,10 @@ $$
 
 where:
 
-- \(r\) is the electron–hole separation.
-- \(\kappa\) is the effective dielectric constant of the surrounding environment.
-- \(r_0\) is the screening length.
-- \(H_0\) and \(Y_0\) are the zeroth-order Struve and Bessel functions of the second kind, respectively.
+- $r$ is the electron–hole separation.
+- $\kappa$ is the effective dielectric constant of the surrounding environment.
+- $r_0$ is the screening length.
+- $H_0$ and $Y_0$ are the zeroth-order Struve and Bessel functions of the second kind, respectively.
 
 The potential is evaluated numerically using an integral representation.
 
@@ -66,17 +66,17 @@ where $E_0$ is the ground-state energy and the zero of energy corresponds to an 
 
 The radial probability density is calculated as
 
-\[
-P(r)=2\pi r|\psi(r)|^2,
-\]
+$$
+P(r)=2\pi r|\psi(r)|^2.
+$$
 
 with the normalization condition
 
-\[
+$$
 \int_0^\infty P(r)\,dr=1.
-\]
+$$
 
-The position of the maximum of \(P(r)\) represents the most probable electron–hole separation.
+The position of the maximum of $P(r)$ represents the most probable electron–hole separation.
 
 ## Simulation Parameters
 
