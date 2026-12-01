@@ -80,7 +80,7 @@ The position of the maximum of $P(r)$ represents the most probable electron–ho
 
 ## Simulation Parameters
 
-| Parameter | Value |
+| $$Parameter$$ | $$Value$$ |
 |---|---:|
 | $$Material$$ | $$MoS₂$$ |
 | $$Electron effective mass$$ | \$$(0.47m_0$$\) |
@@ -95,13 +95,13 @@ The position of the maximum of $P(r)$ represents the most probable electron–ho
 
 For the parameter set above, the simulation gives the following ground-state results:
 
-| Quantity | Numerical result |
+| $$Quantity$$ | $$Numerical result$$ |
 |---|---:|
-| Ground-state energy | -0.20495180 eV |
-| Exciton binding energy | 204.95180 meV |
-| Wavefunction normalization | 1.00000000 |
-| Radial probability integral | 1.00000000 |
-| Most probable separation | 0.8500 nm |
+| $$Ground-state energy$$ | $$-0.20495180 eV$$ |
+| $$Exciton binding energy$$ | $$204.95180 meV$$ |
+| $$Wavefunction normalization$$ | $$1.00000000$$ |
+| $$Radial probability integral$$ | $$1.00000000$$ |
+| $$Most probable separation$$ | $$0.8500 nm$$ |
 
 These values correspond to the numerical settings listed above.
 
