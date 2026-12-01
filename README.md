@@ -83,7 +83,7 @@ The position of the maximum of $P(r)$ represents the most probable electron–ho
 | Parameter | Value |
 |---|---:|
 | Material | MoS₂ |
-| Electron effective mass | \$$(0.47m_0$$\) |
+| $$Electron effective mass$$ | \$$(0.47m_0$$\) |
 | Hole effective mass | \$$(0.54m_0$$\) |
 | Reduced mass | \$$(0.2513m_0$$\) |
 | Dielectric constant, \(\$$kappa$$\) | 2.45 |
