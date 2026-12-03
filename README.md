@@ -113,28 +113,38 @@ These values correspond to the numerical settings listed above.
 
 ### 2. Ground-State Wavefunction
 
-![Ground-State Wavefunction](Results/02_Ground_State_Wavefunction.png)
+<p align="center">
+  <img src="Results/02_Ground_State_Wavefunction.png" width="400">
+</p>
 
 ### 3. Radial Probability Density
 
-![Radial Probability Density](Results/03_Radial_Probability_Density.png)
+<p align="center">
+  <img src="(Results/03_Radial_Probability_Density.png" width="400">
+</p>
 
 ### 4. Binding Energy vs. Dielectric Constant
 
-![Binding Energy vs Dielectric Constant](Results/04_Binding_Energy_vs_Kappa.png)
+<p align="center">
+  <img src="(Results/04_Binding_Energy_vs_Kappa.png" width="400">
+</p>
 
 ### 5. Numerical Convergence
 
-![Numerical Convergence](Results/05_Numerical_Convergence.png)
-
+<p align="center">
+  <img src="(Results/05_Numerical_Convergence.png" width="400">
+</p>
 ### 6. Relative Convergence Error
 
-![Relative Convergence Error](Results/06_Relative_Convergence_Error.png)
+<p align="center">
+  <img src="(Results/06_Relative_Convergence_Error.png" width="400">
+</p>
 
 ### 7. Domain-Size Convergence
 
-![Domain-Size Convergence](Results/07_Domain_Size_Convergence.png)
-
+<p align="center">
+  <img src="(Results/Results/07_Domain_Size_Convergence.png" width="400">
+</p>
 ## Numerical Convergence
 
 Two numerical convergence tests are included.
