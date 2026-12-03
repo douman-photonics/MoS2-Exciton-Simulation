@@ -13,7 +13,7 @@ The project also investigates the dependence of the exciton binding energy on th
 ## Exciton Schematic
 
 <p align="center">
-  <img src="Results/schematic.png" width="400">
+  <img src="Results/schematic.png" width="600">
 </p>
 
 ## Physical Model
