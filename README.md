@@ -2,8 +2,8 @@
 
 ### 1. Interaction Potential
 
-![Rytova-Keldysh Interaction Potential](Results/01_Interaction_Potential.png)
-
+  <img src="Results/01_Interaction_Potential.png" width="400">
+</p>
 ### 2. Ground-State Wavefunction
 
 <p align="center">
