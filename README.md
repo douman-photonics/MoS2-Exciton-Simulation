@@ -22,8 +22,7 @@ The project also investigates the dependence of the exciton binding energy on th
 
 The electron–hole interaction is modeled using
 
-$$
-V_{\mathrm{RK}}(r)= -\frac{\pi e^2}{2\kappa r_0} \left[ H_0\left(\frac{r}{r_0}\right) -
+$$ V_{\mathrm{RK}}(r)= -\frac{\pi e^2}{2\kappa r_0} \left[ H_0\left(\frac{r}{r_0}\right) -
 Y_0\left(\frac{r}{r_0}\right)
 \right]
 $$
@@ -41,16 +40,8 @@ The potential is evaluated numerically using an integral representation.
 
 For the exciton ground state with zero angular momentum, the radial Schrödinger equation is
 
-$$
--\frac{\hbar^2}{2\mu}
-\left[
-\frac{d^2\psi}{dr^2}
-+
-\frac{1}{r}\frac{d\psi}{dr}
-\right]
-+
-V_{\mathrm{RK}}(r)\psi(r)
-=
+$$ -\frac{\hbar^2}{2\mu} \left[ \frac{d^2\psi}{dr^2} +
+\frac{1}{r}\frac{d\psi}{dr} \right] + V_{\mathrm{RK}}(r)\psi(r) =
 E\psi(r).
 $$
 
